@@ -689,7 +689,7 @@ static void TriggerCamera_Fire(edict_t *self)
 		}
 
 		if (!camera)
-			gi.Com_PrintFmt("Illegal target for trigger_misc_camera\n");
+			gi.Com_Print("Illegal target for trigger_misc_camera\n");
 	}
 
 	if (self->delay > 0.0f)

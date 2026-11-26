@@ -246,7 +246,7 @@ THINK(rotate_train_find) (edict_t *self) -> void
 {
 	if (!self->target)
 	{
-		gi.Com_PrintFmt("train_find: no target\n");
+		gi.Com_Print("train_find: no target\n");
 		return;
 	}
 

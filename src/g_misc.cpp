@@ -50,7 +50,7 @@ static bool ScreenFader_ParseColor(const char *string, vec3_t &rgb, float &alpha
 	if (!string || !*string)
 		return false;
 
-	if (sscanf_s(string, "%f %f %f %f", &r, &g, &b, &a) != 4)
+	if (sscanf(string, "%f %f %f %f", &r, &g, &b, &a) != 4)
 		return false;
 
 	rgb[0] = ScreenFader_Clamp01(r);
